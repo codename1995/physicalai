@@ -102,7 +102,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run skill-validator
-        uses: open-edge-platform/geti-ci/actions/skill-validator@dd2b6e59ed10c4937d18c0596502b0a9408ab52a # skill-validator/v0.1.1
+        uses: open-edge-platform/geti-ci/actions/skill-validator@bb6407b2f61257b16da8a6252116a71c74a14b99 # skill-validator/v0.2.1
         with:
           skills-path: skills
           strict: ${{ github.event_name == 'pull_request' && 'true' || 'false' }}
